@@ -2,7 +2,9 @@
 
 To work around bug [https://bugzilla.zimbra.com/show_bug.cgi?id=96712](https://bugzilla.zimbra.com/show_bug.cgi?id=96712) you must use the SOAP API to implement pre-auth. Most people use REST API, but that does not log the users IP.
 
-          <?php
+Here is a php example on how you can make a SOAP request, also note the extra header added for Zimbra X-Forwarded-For, that in this case is filled via another proxy (HTTP_X_FORWARDED_FOR).
+
+         <?php
          validate the user somehow in your code than run log-me-in... change it!
          function log-me-in()
          {
