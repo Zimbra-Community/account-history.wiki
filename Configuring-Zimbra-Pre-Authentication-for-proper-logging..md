@@ -1,4 +1,4 @@
-Configuring Zimbra Pre-Authentication for proper logging.
+
 
 To work around bug [https://bugzilla.zimbra.com/show_bug.cgi?id=96712](https://bugzilla.zimbra.com/show_bug.cgi?id=96712) you must use the SOAP API to implement pre-auth. Most people use REST API, but that does not log the users IP.
 
